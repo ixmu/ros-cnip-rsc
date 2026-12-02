@@ -1,4 +1,4 @@
-#ALL_China   2026-11-30-05
+#ALL_China   2026-12-02-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -124,11 +124,7 @@ add address=27.184.0.0/13 comment="" disabled=no list=List_ALL_China
 add address=27.192.0.0/11 comment="" disabled=no list=List_ALL_China
 add address=27.224.0.0/14 comment="" disabled=no list=List_ALL_China
 add address=31.56.1.0/24 comment="" disabled=no list=List_ALL_China
-add address=31.56.6.0/24 comment="" disabled=no list=List_ALL_China
-add address=31.56.69.0/24 comment="" disabled=no list=List_ALL_China
-add address=31.57.132.0/24 comment="" disabled=no list=List_ALL_China
 add address=31.57.171.0/24 comment="" disabled=no list=List_ALL_China
-add address=31.57.238.0/24 comment="" disabled=no list=List_ALL_China
 add address=36.1.0.0/16 comment="" disabled=no list=List_ALL_China
 add address=36.4.0.0/14 comment="" disabled=no list=List_ALL_China
 add address=36.16.0.0/12 comment="" disabled=no list=List_ALL_China
@@ -237,6 +233,7 @@ add address=43.96.33.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.96.34.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.96.54.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.96.68.0/24 comment="" disabled=no list=List_ALL_China
+add address=43.96.75.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.96.80.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.96.85.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.96.90.0/24 comment="" disabled=no list=List_ALL_China
@@ -294,7 +291,6 @@ add address=43.162.128.0/17 comment="" disabled=no list=List_ALL_China
 add address=43.163.128.0/18 comment="" disabled=no list=List_ALL_China
 add address=43.164.64.0/19 comment="" disabled=no list=List_ALL_China
 add address=43.164.112.0/23 comment="" disabled=no list=List_ALL_China
-add address=43.172.206.0/24 comment="" disabled=no list=List_ALL_China
 add address=43.173.128.0/23 comment="" disabled=no list=List_ALL_China
 add address=43.176.0.0/14 comment="" disabled=no list=List_ALL_China
 add address=43.180.0.0/16 comment="" disabled=no list=List_ALL_China
@@ -461,7 +457,6 @@ add address=43.255.184.0/22 comment="" disabled=no list=List_ALL_China
 add address=43.255.200.0/22 comment="" disabled=no list=List_ALL_China
 add address=43.255.212.0/22 comment="" disabled=no list=List_ALL_China
 add address=43.255.224.0/22 comment="" disabled=no list=List_ALL_China
-add address=44.30.133.0/24 comment="" disabled=no list=List_ALL_China
 add address=44.31.43.0/24 comment="" disabled=no list=List_ALL_China
 add address=44.32.192.0/24 comment="" disabled=no list=List_ALL_China
 add address=45.9.11.0/24 comment="" disabled=no list=List_ALL_China
@@ -507,6 +502,7 @@ add address=45.126.112.0/22 comment="" disabled=no list=List_ALL_China
 add address=45.126.120.0/22 comment="" disabled=no list=List_ALL_China
 add address=45.127.129.0/24 comment="" disabled=no list=List_ALL_China
 add address=45.127.144.0/21 comment="" disabled=no list=List_ALL_China
+add address=45.196.109.0/24 comment="" disabled=no list=List_ALL_China
 add address=45.196.206.0/23 comment="" disabled=no list=List_ALL_China
 add address=45.196.228.0/24 comment="" disabled=no list=List_ALL_China
 add address=45.196.250.0/23 comment="" disabled=no list=List_ALL_China
@@ -952,7 +948,6 @@ add address=82.47.108.0/24 comment="" disabled=no list=List_ALL_China
 add address=82.108.40.0/23 comment="" disabled=no list=List_ALL_China
 add address=82.108.209.0/24 comment="" disabled=no list=List_ALL_China
 add address=82.109.207.0/24 comment="" disabled=no list=List_ALL_China
-add address=82.110.225.0/24 comment="" disabled=no list=List_ALL_China
 add address=82.156.0.0/15 comment="" disabled=no list=List_ALL_China
 add address=83.98.198.0/24 comment="" disabled=no list=List_ALL_China
 add address=84.75.25.0/24 comment="" disabled=no list=List_ALL_China
@@ -1100,7 +1095,7 @@ add address=101.251.0.0/22 comment="" disabled=no list=List_ALL_China
 add address=101.251.80.0/20 comment="" disabled=no list=List_ALL_China
 add address=101.251.128.0/19 comment="" disabled=no list=List_ALL_China
 add address=101.251.160.0/20 comment="" disabled=no list=List_ALL_China
-add address=101.251.176.0/22 comment="" disabled=no list=List_ALL_China
+add address=101.251.176.0/21 comment="" disabled=no list=List_ALL_China
 add address=101.251.192.0/18 comment="" disabled=no list=List_ALL_China
 add address=101.252.0.0/15 comment="" disabled=no list=List_ALL_China
 add address=101.254.0.0/20 comment="" disabled=no list=List_ALL_China
@@ -1118,6 +1113,7 @@ add address=103.3.152.0/21 comment="" disabled=no list=List_ALL_China
 add address=103.4.104.0/23 comment="" disabled=no list=List_ALL_China
 add address=103.4.244.0/24 comment="" disabled=no list=List_ALL_China
 add address=103.5.52.0/24 comment="" disabled=no list=List_ALL_China
+add address=103.5.168.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.5.192.0/23 comment="" disabled=no list=List_ALL_China
 add address=103.5.194.0/24 comment="" disabled=no list=List_ALL_China
 add address=103.5.220.0/22 comment="" disabled=no list=List_ALL_China
@@ -1354,6 +1350,7 @@ add address=103.93.180.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.93.204.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.94.12.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.94.200.0/22 comment="" disabled=no list=List_ALL_China
+add address=103.95.65.0/24 comment="" disabled=no list=List_ALL_China
 add address=103.95.252.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.96.8.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.96.214.0/23 comment="" disabled=no list=List_ALL_China
@@ -1600,6 +1597,7 @@ add address=103.222.32.0/23 comment="" disabled=no list=List_ALL_China
 add address=103.222.40.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.222.176.0/21 comment="" disabled=no list=List_ALL_China
 add address=103.222.216.0/22 comment="" disabled=no list=List_ALL_China
+add address=103.223.16.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.223.132.0/22 comment="" disabled=no list=List_ALL_China
 add address=103.223.144.0/20 comment="" disabled=no list=List_ALL_China
 add address=103.224.232.0/22 comment="" disabled=no list=List_ALL_China
@@ -2999,16 +2997,13 @@ add address=140.249.0.0/16 comment="" disabled=no list=List_ALL_China
 add address=140.250.0.0/16 comment="" disabled=no list=List_ALL_China
 add address=140.255.0.0/16 comment="" disabled=no list=List_ALL_China
 add address=141.11.108.0/24 comment="" disabled=no list=List_ALL_China
+add address=141.11.210.0/24 comment="" disabled=no list=List_ALL_China
 add address=143.14.94.0/24 comment="" disabled=no list=List_ALL_China
 add address=143.14.144.0/24 comment="" disabled=no list=List_ALL_China
 add address=143.14.196.0/23 comment="" disabled=no list=List_ALL_China
 add address=143.14.222.0/24 comment="" disabled=no list=List_ALL_China
-add address=143.20.36.0/24 comment="" disabled=no list=List_ALL_China
-add address=143.20.65.0/24 comment="" disabled=no list=List_ALL_China
-add address=143.20.74.0/24 comment="" disabled=no list=List_ALL_China
 add address=143.20.77.0/24 comment="" disabled=no list=List_ALL_China
 add address=143.20.84.0/24 comment="" disabled=no list=List_ALL_China
-add address=143.20.118.0/24 comment="" disabled=no list=List_ALL_China
 add address=143.20.144.0/24 comment="" disabled=no list=List_ALL_China
 add address=143.64.0.0/16 comment="" disabled=no list=List_ALL_China
 add address=144.0.0.0/16 comment="" disabled=no list=List_ALL_China
@@ -3555,6 +3550,7 @@ add address=202.38.164.0/22 comment="" disabled=no list=List_ALL_China
 add address=202.38.184.0/21 comment="" disabled=no list=List_ALL_China
 add address=202.38.192.0/18 comment="" disabled=no list=List_ALL_China
 add address=202.41.152.0/21 comment="" disabled=no list=List_ALL_China
+add address=202.41.200.0/22 comment="" disabled=no list=List_ALL_China
 add address=202.41.240.0/20 comment="" disabled=no list=List_ALL_China
 add address=202.45.86.0/24 comment="" disabled=no list=List_ALL_China
 add address=202.45.240.0/23 comment="" disabled=no list=List_ALL_China
@@ -3890,7 +3886,7 @@ add address=203.110.208.0/20 comment="" disabled=no list=List_ALL_China
 add address=203.110.232.0/23 comment="" disabled=no list=List_ALL_China
 add address=203.118.248.0/22 comment="" disabled=no list=List_ALL_China
 add address=203.119.25.0/24 comment="" disabled=no list=List_ALL_China
-add address=203.119.26.0/23 comment="" disabled=no list=List_ALL_China
+add address=203.119.26.0/24 comment="" disabled=no list=List_ALL_China
 add address=203.119.29.0/24 comment="" disabled=no list=List_ALL_China
 add address=203.119.80.0/24 comment="" disabled=no list=List_ALL_China
 add address=203.119.83.0/24 comment="" disabled=no list=List_ALL_China
@@ -4065,7 +4061,7 @@ add address=210.77.0.0/18 comment="" disabled=no list=List_ALL_China
 add address=210.77.64.0/19 comment="" disabled=no list=List_ALL_China
 add address=210.77.128.0/19 comment="" disabled=no list=List_ALL_China
 add address=210.77.176.0/20 comment="" disabled=no list=List_ALL_China
-add address=210.77.192.0/18 comment="" disabled=no list=List_ALL_China
+add address=210.77.224.0/19 comment="" disabled=no list=List_ALL_China
 add address=210.78.128.0/24 comment="" disabled=no list=List_ALL_China
 add address=210.78.134.0/23 comment="" disabled=no list=List_ALL_China
 add address=210.78.139.0/24 comment="" disabled=no list=List_ALL_China
@@ -4631,7 +4627,6 @@ add address=223.223.192.0/20 comment="" disabled=no list=List_ALL_China
 add address=223.240.0.0/13 comment="" disabled=no list=List_ALL_China
 add address=223.248.0.0/16 comment="" disabled=no list=List_ALL_China
 add address=223.249.192.0/18 comment="" disabled=no list=List_ALL_China
-add address=223.251.192.0/18 comment="" disabled=no list=List_ALL_China
 add address=223.252.194.0/24 comment="" disabled=no list=List_ALL_China
 add address=223.252.199.0/24 comment="" disabled=no list=List_ALL_China
 add address=223.252.200.0/23 comment="" disabled=no list=List_ALL_China

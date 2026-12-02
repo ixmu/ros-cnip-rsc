@@ -1,4 +1,4 @@
-#ChinaUnicom   2026-11-30-05
+#ChinaUnicom   2026-12-02-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -6,7 +6,7 @@ add address=1.2.4.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=1.24.0.0/13 comment="" disabled=no list=List_ChinaUnicom
 add address=1.45.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=1.56.0.0/13 comment="" disabled=no list=List_ChinaUnicom
-add address=1.92.192.0/18 comment="" disabled=no list=List_ChinaUnicom
+add address=1.92.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=1.94.0.0/15 comment="" disabled=no list=List_ChinaUnicom
 add address=1.119.178.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=1.119.192.0/21 comment="" disabled=no list=List_ChinaUnicom
@@ -175,7 +175,6 @@ add address=43.255.68.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=43.255.84.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=43.255.96.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=43.255.200.0/22 comment="" disabled=no list=List_ChinaUnicom
-add address=43.255.212.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=45.65.20.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=45.113.24.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=45.113.40.0/22 comment="" disabled=no list=List_ChinaUnicom
@@ -610,7 +609,6 @@ add address=103.224.232.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=103.227.120.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=103.227.136.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=103.227.228.0/22 comment="" disabled=no list=List_ChinaUnicom
-add address=103.228.160.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=103.228.204.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=103.228.208.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=103.229.148.0/22 comment="" disabled=no list=List_ChinaUnicom
@@ -839,6 +837,15 @@ add address=114.215.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=114.240.0.0/12 comment="" disabled=no list=List_ChinaUnicom
 add address=115.29.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=115.31.64.0/22 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.0.0/19 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.32.0/20 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.52.0/22 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.56.0/21 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.64.0/19 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.104.0/21 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.112.0/22 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.120.0/21 comment="" disabled=no list=List_ChinaUnicom
+add address=115.32.128.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=115.33.0.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=115.33.64.0/18 comment="" disabled=no list=List_ChinaUnicom
 add address=115.33.128.0/20 comment="" disabled=no list=List_ChinaUnicom
@@ -925,8 +932,7 @@ add address=116.198.144.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=116.198.160.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=116.198.176.0/21 comment="" disabled=no list=List_ChinaUnicom
 add address=116.204.0.0/17 comment="" disabled=no list=List_ChinaUnicom
-add address=116.205.0.0/18 comment="" disabled=no list=List_ChinaUnicom
-add address=116.205.128.0/17 comment="" disabled=no list=List_ChinaUnicom
+add address=116.205.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=116.214.32.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=116.214.128.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=116.214.133.0/24 comment="" disabled=no list=List_ChinaUnicom
@@ -1027,6 +1033,7 @@ add address=119.253.32.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=119.253.64.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=120.0.0.0/12 comment="" disabled=no list=List_ChinaUnicom
 add address=120.24.0.0/14 comment="" disabled=no list=List_ChinaUnicom
+add address=120.46.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=120.52.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=120.55.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=120.65.0.0/16 comment="" disabled=no list=List_ChinaUnicom
@@ -1176,10 +1183,7 @@ add address=123.58.186.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=123.58.188.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=123.58.240.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=123.59.0.0/16 comment="" disabled=no list=List_ChinaUnicom
-add address=123.60.0.0/17 comment="" disabled=no list=List_ChinaUnicom
-add address=123.60.128.0/18 comment="" disabled=no list=List_ChinaUnicom
-add address=123.60.192.0/20 comment="" disabled=no list=List_ChinaUnicom
-add address=123.60.224.0/20 comment="" disabled=no list=List_ChinaUnicom
+add address=123.60.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=123.103.2.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=123.103.4.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=123.103.8.0/22 comment="" disabled=no list=List_ChinaUnicom
@@ -1203,6 +1207,7 @@ add address=123.148.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=123.152.0.0/13 comment="" disabled=no list=List_ChinaUnicom
 add address=123.188.0.0/14 comment="" disabled=no list=List_ChinaUnicom
 add address=123.232.0.0/14 comment="" disabled=no list=List_ChinaUnicom
+add address=123.249.0.0/17 comment="" disabled=no list=List_ChinaUnicom
 add address=124.14.64.0/18 comment="" disabled=no list=List_ChinaUnicom
 add address=124.14.224.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=124.22.0.0/15 comment="" disabled=no list=List_ChinaUnicom
@@ -1275,13 +1280,12 @@ add address=125.254.168.0/21 comment="" disabled=no list=List_ChinaUnicom
 add address=128.107.24.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=131.228.96.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=132.237.134.0/24 comment="" disabled=no list=List_ChinaUnicom
-add address=139.5.60.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.0.0/18 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.64.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.96.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.100.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.104.0/21 comment="" disabled=no list=List_ChinaUnicom
-add address=139.9.120.0/21 comment="" disabled=no list=List_ChinaUnicom
+add address=139.9.112.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.128.0/18 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.192.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=139.9.224.0/20 comment="" disabled=no list=List_ChinaUnicom
@@ -1526,7 +1530,7 @@ add address=203.107.120.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=203.107.124.0/23 comment="" disabled=no list=List_ChinaUnicom
 add address=203.118.248.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=203.119.25.0/24 comment="" disabled=no list=List_ChinaUnicom
-add address=203.119.26.0/23 comment="" disabled=no list=List_ChinaUnicom
+add address=203.119.26.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=203.119.29.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=203.119.128.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=203.119.160.0/24 comment="" disabled=no list=List_ChinaUnicom
@@ -1616,7 +1620,7 @@ add address=210.76.77.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=210.76.85.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=210.77.32.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=210.77.144.0/20 comment="" disabled=no list=List_ChinaUnicom
-add address=210.77.192.0/18 comment="" disabled=no list=List_ChinaUnicom
+add address=210.77.224.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=210.79.224.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=210.82.0.0/15 comment="" disabled=no list=List_ChinaUnicom
 add address=210.87.128.0/18 comment="" disabled=no list=List_ChinaUnicom
@@ -1925,7 +1929,6 @@ add address=223.203.100.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=223.212.0.0/15 comment="" disabled=no list=List_ChinaUnicom
 add address=223.223.176.0/21 comment="" disabled=no list=List_ChinaUnicom
 add address=223.248.0.0/16 comment="" disabled=no list=List_ChinaUnicom
-add address=223.251.192.0/18 comment="" disabled=no list=List_ChinaUnicom
 add address=223.252.194.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=223.252.199.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=223.252.200.0/23 comment="" disabled=no list=List_ChinaUnicom
