@@ -9,6 +9,10 @@ name: NoRoute Config
 # 每次运行生成两套（IPv4 与 IPv6 表按族分别使用，条数预算各自独立）：
 #   ocserv/          标准档  1000 v4 + 800 v6，全终端可用
 #   ocserv/lite/     精简档  320 v4 + 384 v6，给路由表容量受限的客户端
+#
+# 输出格式跟 ocserv 官方 doc/sample.config 一致：IPv4 点分掩码、IPv6 前缀长度，
+# 本地/保留段排在文件开头（中国段在后）。写法与条数预算都无需在此传参，
+# 改 .github/scripts/norange.py 的默认值即可。
 on:
   workflow_dispatch:
     inputs:
@@ -118,7 +122,8 @@ jobs:
               --prune-v6  "$5"
             for f in ipv4 ipv6; do
               echo "--- $1/no-route-${f}.conf ---"
-              head -6 "$1/no-route-${f}.conf"
+              # 头部统计 + 本地段 + 中国段头两条
+              sed -n '1,20p' "$1/no-route-${f}.conf"
               printf 'no-route lines: %s\n' "$(grep -c '^no-route' "$1/no-route-${f}.conf" || true)"
             done
           }

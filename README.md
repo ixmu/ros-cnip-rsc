@@ -59,11 +59,11 @@ remove [find list=List_ALL_China]
 
 | 目录 | 定位 | IPv4 | IPv6 | 路由条数¹ | 中国IP覆盖率 v4 / v6 | 精确率 v4 / v6 | 单族下发体积² |
 |------|------|-----:|-----:|---------:|:-------------------:|:-------------:|------------:|
-| `ocserv/` | 标准档 | 1000 | 800 | 1008 / 804 | 98.73% / 100.00% | 99.65% / 99.96% | 48 KB / 40 KB |
-| `ocserv/lite/` | 精简档（受限客户端） | 320 | 384 | 328 / 388 | 88.76% / 100.00% | 96.39% / 97.74% | 15 KB / 19 KB |
+| `ocserv/` | 标准档 | 1000 | 800 | 1008 / 804 | 98.73% / 100.00% | 99.67% / 99.94% | 46 KB / 31 KB |
+| `ocserv/lite/` | 精简档（受限客户端） | 320 | 384 | 328 / 388 | 88.77% / 100.00% | 96.39% / 97.51% | 15 KB / 16 KB |
 
-> ¹ 含文件末尾附带的 12 条本地/保留段（IPv4 8 条 + IPv6 4 条），这部分不计入条数预算。
-> ² ocserv 把每条路由作为一行 `X-CSTP-Split-Exclude:` 下发，实测约 48~50 B/条。IPv4 与 IPv6 两张表按地址族分别引入、**不会同时加载**，所以条数预算和体积都按单族计算。
+> ¹ 含文件开头自带的 12 条本地/保留段（IPv4 8 条 + IPv6 4 条），这部分不计入条数预算，也不参与 DP 裁剪。
+> ² ocserv 把每条路由作为一行 `X-CSTP-Split-Exclude:` 下发，实测 IPv4 约 47 B/条、IPv6 约 39~43 B/条（客户端拿到 `X-CSTP-Split-Exclude-IP6:` 时取上限）。IPv4 与 IPv6 两张表按地址族分别引入、**不会同时加载**，所以条数预算和体积都按单族计算。
 
 指标以全量列表 `all_china.rsc` / `all_china_v6.rsc` 为基准：
 
@@ -74,9 +74,9 @@ remove [find list=List_ALL_China]
 ### 为什么是 1000 + 800（按族独立计算）
 
 - **服务端没有条数上限**：`config.c` 对 `no-route` 只做语法检查、不限量，`send_routes()`（`worker-vpn.c`）逐条拼 `X-CSTP-Split-Exclude` 头。条目多只会线性增大下发体积，ocserv 老版本（0.4.x）与 1.x 最新版在这点上没有差别，客户端也不用担心 ocserv 版本。
-- **客户端的上限是字节而不是条数**：Android 平台 VPN profile 的硬上限是 128 KB（AOSP `Vpn.java`：`MAX_VPN_PROFILE_SIZE_BYTES = 1 << 17`，超限直接报 `Profile too big`）。按实测约 50 B/条折算，单族 1000 条 ≈ 48 KB，连证书、DNS、域名一起也只用掉三分之一左右；即便把 v4、v6 两张表同时下发（约 88 KB）仍在限制内。Cisco AnyConnect / Secure Client 4.10 及更新版本（Windows、macOS、Linux）没有公布 split exclude 的固定条数上限，走的是同一条 `X-CSTP-Split-Exclude` 解析路径，4.10 能收的路由数不会比新版少；真正没保证的是移动端 App 处理大路由表的开销，所以另外提供 `ocserv/lite/`（约 330 / 390 条）。
-- **再往上没有意义**：IPv4 覆盖率在 1000 条时已达 98.73%，λ=1 的精确率 99.65%，超过 1000 条后每 100 条只换 0.1~0.2 个点；IPv6 源列表只有 2088 条，800 条已把超覆盖压到 0.0%，继续加条只是把同一批地址拆得更碎。
-- 精度收益的拐点也支持这个选择：IPv6 精确率从 320 条的 85.9% 跳到 384 条的 97.7%，此后每加 64 条只涨约 1 个点；IPv4 在 λ=1 下 512 → 800 → 1000 分别只多换 3.7、0.7 个点覆盖率。
+- **客户端的上限是字节而不是条数**：Android 平台 VPN profile 的硬上限是 128 KB（AOSP `Vpn.java`：`MAX_VPN_PROFILE_SIZE_BYTES = 1 << 17`，超限直接报 `Profile too big`）。按实测约 47 B/条折算，单族 1000 条 ≈ 46 KB，连证书、DNS、域名一起也只用掉三分之一左右；即便把 v4、v6 两张表同时下发（约 77 KB）仍在限制内。Cisco AnyConnect / Secure Client 4.10 及更新版本（Windows、macOS、Linux）没有公布 split exclude 的固定条数上限，走的是同一条 `X-CSTP-Split-Exclude` 解析路径，4.10 能收的路由数不会比新版少；真正没保证的是移动端 App 处理大路由表的开销，所以另外提供 `ocserv/lite/`（约 330 / 390 条）。
+- **再往上没有意义**：IPv4 覆盖率在 1000 条时已达 98.73%，λ=1 的精确率 99.67%，超过 1000 条后每 100 条只换 0.1~0.2 个点；IPv6 源列表只有 2128 条，800 条已把超覆盖压到 0.1%，继续加条只是把同一批地址拆得更碎。
+- 精度收益的拐点也支持这个选择：IPv6 精确率从 320 条的 85.9% 跳到 384 条的 97.5%，此后每加 64 条只涨约 1 个点；IPv4 在 λ=1 下 512 → 800 → 1000 分别只多换 3.7、0.7 个点覆盖率。
 
 ### 算法
 
@@ -127,33 +127,39 @@ IPv6（`λ = 0`，覆盖率恒为 100%）：
 
 ### 格式与使用
 
-默认输出 CIDR 写法，IPv4 / IPv6 一致：
+默认按 ocserv 官方 `doc/sample.config` 的写法输出——IPv4 用点分掩码，IPv6 用前缀长度（ocserv 没有 IPv6 掩码写法），本地/保留段放在文件开头、中国段紧随其后，两段各自按地址升序：
 
 ```ini
-# IPv4
-no-route = 1.12.0.0/14
-# IPv6
-no-route = 2001:250::/30
+# 本地 / 保留段
+no-route = 10.0.0.0/255.0.0.0
+no-route = 192.168.0.0/255.255.0.0
+
+# 中国段
+no-route = 1.12.0.0/255.252.0.0          # IPv4
+no-route = 2001:250::/30                 # IPv6
 ```
 
-ocserv 的 route/no-route 只接受 `地址/前缀` 或 `地址/点分掩码` 两种写法（空格分隔的掩码会被判非法并丢弃）。两种写法解析后的路由集合完全相同，对准确率没有影响，CIDR 只带来两点实际好处：文件小 26%，以及可直接复制到 iptables / ipset / nftables / RouterOS。上游解析代码 `src/ip-util.c`（master 的 `ip_route_sanity_check()`、1.3.0 的 `ipv4_network_to_strmask()`）都会把数字前缀在内部转换成点分掩码，因此 ocserv 4.10 这类老版本同样可用。需要点分掩码时加 `--ipv4-format netmask`。
+ocserv 的 route/no-route 只接受 `地址/前缀` 或 `地址/点分掩码` 两种写法（空格分隔的掩码会被判非法并丢弃），两种写法解析后的路由集合完全相同，对准确率没有影响。选点分掩码还有一层实测理由：它就是客户端实际收到的写法。`ip_route_sanity_check()`（`src/ip-util.c`；1.3.0 的注释直接写着「The expected format by clients for IPv4 is xxx.xxx.xxx.xxx/xxx.xxx.xxx.xxx」）会在拼 `X-CSTP-Split-Exclude` 之前把数字前缀改写成点分掩码，所以写 CIDR 在下发体积上一分不省，只是源文件小 27%、便于复制到 iptables / ipset / nftables / RouterOS 而已，需要时加 `--ipv4-format cidr`。本地段排最前则是为了抗截断：个别客户端对 split-exclude 条数有隐式上限、只取前面若干条，先下发的本地段更可能存活。四个产物已用官方镜像 `ocserv/ocserv:1.6.0` 的 `ocserv -t -c` 全量校验通过（exit=0，无 route 相关告警）。
 
-标准用法——按地址族分别引入标准档：
+标准用法——按地址族分别贴入标准档。ocserv 没有配置文件 include 指令（1.6.0 实测：写了只会 `warning: skipping unknown option 'include'`，路由一条都不会加载），整段内容贴进 `ocserv.conf` 或 `config-per-group/` 下的分组文件即可：
 
 ```ini
-include = /etc/ocserv/no-route-ipv4.conf
-include = /etc/ocserv/no-route-ipv6.conf
+# /etc/ocserv/ocserv.conf   （内容取自 ocserv/no-route-ipv4.conf + no-route-ipv6.conf）
+no-route = 10.0.0.0/255.0.0.0
+...
 ```
 
 老客户端 / 移动端分组改用精简档：`config-per-group` 里的 `no-route` 默认**替换**全局值，需要与全局叠加时把 `append-routes = true` 打开。
 
 ```ini
 # /etc/ocserv/config-per-group/mobile   （内容取自 ocserv/lite/ 两个文件）
-no-route = 1.12.0.0/14
+no-route = 10.0.0.0/255.0.0.0
 ...
 ```
 
-文件末尾附带的本地/保留段（`10/8`、`100.64/10`、`127/8`、`169.254/16`、`172.16/12`、`192.168/16`、`224/4`、`240/4`，IPv6 为 `::1/128`、`fc00::/7`、`fe80::/10`、`ff00::/8`）不计入条数预算，用 `--no-include-private` 可关闭，且已验证与中国规则无重叠。
+分组文件建议在最前面保留一行 `no-route = <服务器公网地址>/255.255.255.255`，否则隧道自己的地址也会被判成直连（`Ocserv/ocserv/ctl.sh` 就是靠替换这一行更新地址的）。
+
+自带的本地/保留段（`10/8`、`100.64/10`、`127/8`、`169.254/16`、`172.16/12`、`192.168/16`、`224/4`、`240/4`，IPv6 为 `::1/128`、`fc00::/7`、`fe80::/10`、`ff00::/8`）不计入条数预算，用 `--no-include-private` 可关闭，且已验证与中国规则无重叠。
 
 本地重新生成：
 
