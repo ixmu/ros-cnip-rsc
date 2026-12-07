@@ -1,4 +1,4 @@
-#Other_China   2026-12-06-05
+#Other_China   2026-12-07-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -683,7 +683,6 @@ add address=163.181.157.0/24 comment="" disabled=no list=List_Other_China
 add address=163.181.252.0/24 comment="" disabled=no list=List_Other_China
 add address=163.223.140.0/24 comment="" disabled=no list=List_Other_China
 add address=163.223.173.0/24 comment="" disabled=no list=List_Other_China
-add address=163.223.178.0/24 comment="" disabled=no list=List_Other_China
 add address=163.228.0.0/16 comment="" disabled=no list=List_Other_China
 add address=164.37.218.0/24 comment="" disabled=no list=List_Other_China
 add address=165.99.4.0/24 comment="" disabled=no list=List_Other_China
