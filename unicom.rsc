@@ -1,4 +1,4 @@
-#ChinaUnicom   2026-12-09-05
+#ChinaUnicom   2026-12-10-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -1446,7 +1446,6 @@ add address=202.69.16.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=202.75.208.0/21 comment="" disabled=no list=List_ChinaUnicom
 add address=202.84.17.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=202.85.208.0/20 comment="" disabled=no list=List_ChinaUnicom
-add address=202.90.20.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=202.90.96.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=202.91.176.0/21 comment="" disabled=no list=List_ChinaUnicom
 add address=202.91.184.0/23 comment="" disabled=no list=List_ChinaUnicom
