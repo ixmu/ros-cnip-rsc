@@ -1,4 +1,4 @@
-#ChinaTelecom   2026-12-11-05
+#ChinaTelecom   2026-12-12-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -176,9 +176,6 @@ add address=43.230.222.0/23 comment="" disabled=no list=List_ChinaTelecom
 add address=43.231.96.0/20 comment="" disabled=no list=List_ChinaTelecom
 add address=43.231.144.0/20 comment="" disabled=no list=List_ChinaTelecom
 add address=43.231.160.0/22 comment="" disabled=no list=List_ChinaTelecom
-add address=43.231.167.0/24 comment="" disabled=no list=List_ChinaTelecom
-add address=43.231.168.0/23 comment="" disabled=no list=List_ChinaTelecom
-add address=43.231.170.0/24 comment="" disabled=no list=List_ChinaTelecom
 add address=43.240.0.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=43.240.60.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=43.240.74.0/23 comment="" disabled=no list=List_ChinaTelecom
@@ -1096,10 +1093,8 @@ add address=113.31.192.0/20 comment="" disabled=no list=List_ChinaTelecom
 add address=113.44.0.0/16 comment="" disabled=no list=List_ChinaTelecom
 add address=113.45.0.0/18 comment="" disabled=no list=List_ChinaTelecom
 add address=113.45.64.0/19 comment="" disabled=no list=List_ChinaTelecom
-add address=113.45.96.0/22 comment="" disabled=no list=List_ChinaTelecom
-add address=113.45.102.0/23 comment="" disabled=no list=List_ChinaTelecom
-add address=113.45.104.0/21 comment="" disabled=no list=List_ChinaTelecom
-add address=113.45.112.0/22 comment="" disabled=no list=List_ChinaTelecom
+add address=113.45.96.0/20 comment="" disabled=no list=List_ChinaTelecom
+add address=113.45.112.0/21 comment="" disabled=no list=List_ChinaTelecom
 add address=113.45.120.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=113.45.128.0/17 comment="" disabled=no list=List_ChinaTelecom
 add address=113.46.0.0/16 comment="" disabled=no list=List_ChinaTelecom
@@ -1294,6 +1289,7 @@ add address=116.218.0.0/18 comment="" disabled=no list=List_ChinaTelecom
 add address=116.218.64.0/19 comment="" disabled=no list=List_ChinaTelecom
 add address=116.218.128.0/20 comment="" disabled=no list=List_ChinaTelecom
 add address=116.218.144.0/21 comment="" disabled=no list=List_ChinaTelecom
+add address=116.218.152.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=116.224.0.0/12 comment="" disabled=no list=List_ChinaTelecom
 add address=116.242.0.0/16 comment="" disabled=no list=List_ChinaTelecom
 add address=116.246.0.0/15 comment="" disabled=no list=List_ChinaTelecom
@@ -1930,6 +1926,7 @@ add address=161.207.8.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=161.207.16.0/24 comment="" disabled=no list=List_ChinaTelecom
 add address=162.14.0.0/16 comment="" disabled=no list=List_ChinaTelecom
 add address=163.47.4.0/22 comment="" disabled=no list=List_ChinaTelecom
+add address=163.52.246.0/23 comment="" disabled=no list=List_ChinaTelecom
 add address=163.53.45.0/24 comment="" disabled=no list=List_ChinaTelecom
 add address=163.53.60.0/22 comment="" disabled=no list=List_ChinaTelecom
 add address=163.53.88.0/21 comment="" disabled=no list=List_ChinaTelecom

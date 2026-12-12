@@ -1,4 +1,4 @@
-#ChinaUnicom   2026-12-11-05
+#ChinaUnicom   2026-12-12-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -749,10 +749,8 @@ add address=113.31.160.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=113.44.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=113.45.0.0/18 comment="" disabled=no list=List_ChinaUnicom
 add address=113.45.64.0/19 comment="" disabled=no list=List_ChinaUnicom
-add address=113.45.96.0/22 comment="" disabled=no list=List_ChinaUnicom
-add address=113.45.102.0/23 comment="" disabled=no list=List_ChinaUnicom
-add address=113.45.104.0/21 comment="" disabled=no list=List_ChinaUnicom
-add address=113.45.112.0/22 comment="" disabled=no list=List_ChinaUnicom
+add address=113.45.96.0/20 comment="" disabled=no list=List_ChinaUnicom
+add address=113.45.112.0/21 comment="" disabled=no list=List_ChinaUnicom
 add address=113.45.120.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=113.45.128.0/17 comment="" disabled=no list=List_ChinaUnicom
 add address=113.46.0.0/16 comment="" disabled=no list=List_ChinaUnicom
@@ -941,6 +939,7 @@ add address=116.218.0.0/18 comment="" disabled=no list=List_ChinaUnicom
 add address=116.218.64.0/19 comment="" disabled=no list=List_ChinaUnicom
 add address=116.218.128.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=116.218.144.0/21 comment="" disabled=no list=List_ChinaUnicom
+add address=116.218.152.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=116.242.0.0/16 comment="" disabled=no list=List_ChinaUnicom
 add address=116.255.128.0/17 comment="" disabled=no list=List_ChinaUnicom
 add address=117.8.0.0/13 comment="" disabled=no list=List_ChinaUnicom
@@ -1159,6 +1158,7 @@ add address=122.200.120.0/22 comment="" disabled=no list=List_ChinaUnicom
 add address=122.200.124.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=123.4.0.0/14 comment="" disabled=no list=List_ChinaUnicom
 add address=123.8.0.0/13 comment="" disabled=no list=List_ChinaUnicom
+add address=123.49.195.0/24 comment="" disabled=no list=List_ChinaUnicom
 add address=123.56.0.0/15 comment="" disabled=no list=List_ChinaUnicom
 add address=123.58.0.0/20 comment="" disabled=no list=List_ChinaUnicom
 add address=123.58.32.0/23 comment="" disabled=no list=List_ChinaUnicom
