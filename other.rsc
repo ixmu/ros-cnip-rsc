@@ -1,4 +1,4 @@
-#Other_China   2026-12-18-05
+#Other_China   2026-12-19-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -137,7 +137,8 @@ add address=43.240.44.0/22 comment="" disabled=no list=List_Other_China
 add address=43.247.68.0/22 comment="" disabled=no list=List_Other_China
 add address=43.249.168.0/22 comment="" disabled=no list=List_Other_China
 add address=44.31.43.0/24 comment="" disabled=no list=List_Other_China
-add address=44.32.69.0/24 comment="" disabled=no list=List_Other_China
+add address=44.31.212.0/24 comment="" disabled=no list=List_Other_China
+add address=44.32.191.0/24 comment="" disabled=no list=List_Other_China
 add address=44.32.192.0/24 comment="" disabled=no list=List_Other_China
 add address=45.9.11.0/24 comment="" disabled=no list=List_Other_China
 add address=45.15.104.0/23 comment="" disabled=no list=List_Other_China
@@ -228,7 +229,7 @@ add address=47.246.88.0/22 comment="" disabled=no list=List_Other_China
 add address=47.246.92.0/23 comment="" disabled=no list=List_Other_China
 add address=47.246.104.0/21 comment="" disabled=no list=List_Other_China
 add address=47.246.120.0/24 comment="" disabled=no list=List_Other_China
-add address=47.246.122.0/23 comment="" disabled=no list=List_Other_China
+add address=47.246.122.0/24 comment="" disabled=no list=List_Other_China
 add address=47.246.124.0/23 comment="" disabled=no list=List_Other_China
 add address=47.246.128.0/22 comment="" disabled=no list=List_Other_China
 add address=47.246.136.0/21 comment="" disabled=no list=List_Other_China
@@ -318,6 +319,11 @@ add address=78.105.103.0/24 comment="" disabled=no list=List_Other_China
 add address=78.105.182.0/23 comment="" disabled=no list=List_Other_China
 add address=79.109.2.0/23 comment="" disabled=no list=List_Other_China
 add address=79.109.16.0/20 comment="" disabled=no list=List_Other_China
+add address=79.109.89.0/24 comment="" disabled=no list=List_Other_China
+add address=79.109.90.0/23 comment="" disabled=no list=List_Other_China
+add address=79.109.92.0/22 comment="" disabled=no list=List_Other_China
+add address=79.109.96.0/20 comment="" disabled=no list=List_Other_China
+add address=79.109.112.0/23 comment="" disabled=no list=List_Other_China
 add address=79.110.165.0/24 comment="" disabled=no list=List_Other_China
 add address=79.176.18.0/24 comment="" disabled=no list=List_Other_China
 add address=79.176.50.0/23 comment="" disabled=no list=List_Other_China
