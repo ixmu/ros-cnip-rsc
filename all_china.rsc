@@ -1,4 +1,4 @@
-#ALL_China   2026-12-21-05
+#ALL_China   2026-12-23-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -75,10 +75,7 @@ add address=8.220.128.0/18 comment="" disabled=no list=List_ALL_China
 add address=8.221.0.0/17 comment="" disabled=no list=List_ALL_China
 add address=8.222.16.0/20 comment="" disabled=no list=List_ALL_China
 add address=8.222.128.0/17 comment="" disabled=no list=List_ALL_China
-add address=9.151.32.0/20 comment="" disabled=no list=List_ALL_China
 add address=9.151.224.0/21 comment="" disabled=no list=List_ALL_China
-add address=9.232.64.0/21 comment="" disabled=no list=List_ALL_China
-add address=9.237.80.0/20 comment="" disabled=no list=List_ALL_China
 add address=9.249.48.0/20 comment="" disabled=no list=List_ALL_China
 add address=13.141.58.0/23 comment="" disabled=no list=List_ALL_China
 add address=13.141.114.0/23 comment="" disabled=no list=List_ALL_China
@@ -2836,6 +2833,7 @@ add address=124.155.250.0/24 comment="" disabled=no list=List_ALL_China
 add address=124.155.252.0/22 comment="" disabled=no list=List_ALL_China
 add address=124.156.96.0/19 comment="" disabled=no list=List_ALL_China
 add address=124.156.128.0/18 comment="" disabled=no list=List_ALL_China
+add address=124.156.240.0/22 comment="" disabled=no list=List_ALL_China
 add address=124.158.192.0/19 comment="" disabled=no list=List_ALL_China
 add address=124.160.0.0/13 comment="" disabled=no list=List_ALL_China
 add address=124.172.0.0/14 comment="" disabled=no list=List_ALL_China
@@ -3317,7 +3315,9 @@ add address=178.93.215.0/24 comment="" disabled=no list=List_ALL_China
 add address=178.93.241.0/24 comment="" disabled=no list=List_ALL_China
 add address=178.94.17.0/24 comment="" disabled=no list=List_ALL_China
 add address=178.94.169.0/24 comment="" disabled=no list=List_ALL_China
+add address=178.94.189.0/24 comment="" disabled=no list=List_ALL_China
 add address=178.94.190.0/24 comment="" disabled=no list=List_ALL_China
+add address=178.94.220.0/24 comment="" disabled=no list=List_ALL_China
 add address=178.95.75.0/24 comment="" disabled=no list=List_ALL_China
 add address=178.95.137.0/24 comment="" disabled=no list=List_ALL_China
 add address=178.95.168.0/24 comment="" disabled=no list=List_ALL_China
