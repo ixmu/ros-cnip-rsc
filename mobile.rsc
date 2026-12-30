@@ -1,4 +1,4 @@
-#ChinaMobile   2026-12-29-05
+#ChinaMobile   2026-12-30-05
 #WWW.TCP5.COM  Metro  QQ群:122744483
 #
 /ip firewall address-list
@@ -63,8 +63,7 @@ add address=43.239.172.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=43.240.0.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=43.240.60.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=43.240.136.0/22 comment="" disabled=no list=List_ChinaMobile
-add address=43.241.48.0/23 comment="" disabled=no list=List_ChinaMobile
-add address=43.241.50.0/24 comment="" disabled=no list=List_ChinaMobile
+add address=43.241.48.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=43.241.76.0/22 comment="" disabled=no list=List_ChinaMobile
 add address=43.241.168.0/21 comment="" disabled=no list=List_ChinaMobile
 add address=43.241.176.0/22 comment="" disabled=no list=List_ChinaMobile
@@ -460,7 +459,6 @@ add address=161.163.28.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=161.189.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=161.207.18.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=163.53.128.0/22 comment="" disabled=no list=List_ChinaMobile
-add address=165.99.4.0/24 comment="" disabled=no list=List_ChinaMobile
 add address=167.220.246.0/23 comment="" disabled=no list=List_ChinaMobile
 add address=180.77.0.0/16 comment="" disabled=no list=List_ChinaMobile
 add address=180.78.0.0/15 comment="" disabled=no list=List_ChinaMobile
